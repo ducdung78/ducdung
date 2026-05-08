@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huấn luyện Thiết kế Slide & Landing Page AI - VTNet 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+/* 1. SETUP & BRAND COLORS (VIETTEL NETWORKS) */
+:root {
+  --vt-red: #EE0033;
+  --vt-dark: #1e293b;
+  --vt-gray: #64748b;
+  --vt-bg: #f8fafc;
+}
+
+* { box-sizing: border-box; }
+body { background-color: #e2e8f0; display: grid; gap: 20px; margin: 0; min-height: 100vh; padding: 20px 0; place-items: center; }
+
+.slide-container {
+  align-items: center;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  font-family: 'Lato', sans-serif;
+  height: 720px;
+  justify-content: center;
+  overflow: hidden;
+  padding: 60px 80px;
+  position: relative;
+  width: 1280px;
+}
+
+/* DECORATION */
+.slide-container::before {
+  content: '';
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 8px;
+  background-color: var(--vt-red);
+  z-index: 10;
+}
+
+/* TYPOGRAPHY */
+h1, h2, h3 { font-family: 'Poppins', sans-serif; margin: 0; }
+h1 { font-size: 56px; text-transform: uppercase; line-height: 1.2; color: var(--vt-dark); }
+.slide-title { font-size: 38px; color: var(--vt-red); margin-bottom: 40px; text-align: left; width: 100%; border-bottom: 2px solid #f1f5f9; padding-bottom: 15px; }
+h3 { font-size: 26px; color: var(--vt-dark); margin-bottom: 15px; }
+p, li { font-size: 20px; line-height: 1.6; color: #334155; }
+
+/* LAYOUTS */
+.content-area { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; }
+.two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; width: 100%; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; width: 100%; }
+
+.card { background: var(--vt-bg); padding: 30px; border-radius: 16px; border: 1px solid #e2e8f0; position: relative; }
+.card .icon { font-size: 40px; color: var(--vt-red); margin-bottom: 20px; }
+
+.image-box { border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.08); border: 1px solid #e2e8f0; }
+.image-box img { width: 100%; height: 100%; object-fit: cover; }
+
+.bullet-list { list-style: none; padding: 0; }
+.bullet-list li { margin-bottom: 15px; padding-left: 40px; position: relative; }
+.bullet-list i { position: absolute; left: 0; top: 6px; color: var(--vt-red); font-size: 22px; }
+
+/* SPECIALS */
+.highlight-box { background: #fff1f2; border-left: 4px solid var(--vt-red); padding: 20px; border-radius: 0 12px 12px 0; margin-top: 20px; }
+.footer-info { position: absolute; bottom: 30px; right: 80px; font-size: 14px; color: #94a3b8; }
+.badge { background: var(--vt-red); color: white; padding: 4px 12px; border-radius: 20px; font-size: 14px; font-weight: bold; margin-bottom: 10px; display: inline-block; }
+
+    </style>
+</head>
+<body>
+
+<!-- SLIDE 1: TRANG TIÊU ĐỀ -->
+<div class="slide-container" id="slide1">
+    <div class="content-area" style="text-align: center;">
+        <p style="letter-spacing: 4px; font-weight: 700; color: var(--vt-gray); margin-bottom: 20px;">TỔNG CÔNG TY MẠNG LƯỚI VIETTEL</p>
+        <h1>AI VIBE 2026<br><span style="color: var(--vt-red);">THIẾT KẾ SLIDE & LANDING PAGE</span></h1>
+        <p style="font-size: 26px; margin-top: 20px;">Tư duy "High-Conversion" & Kỹ thuật Frontend thực chiến với AI</p>
+        <div style="margin-top: 60px; font-size: 18px;">
+            <p><strong>Giảng viên:</strong> Nhóm chuyên gia AI - VTNet</p>
+            <p>Hà Nội, tháng 05/2026</p>
+        </div>
+    </div>
+</div>
+
+<!-- SLIDE 2: MỤC LỤC TỔNG QUAN -->
+<div class="slide-container" id="slide2">
+    <h2 class="slide-title">Nội dung khóa huấn luyện</h2>
+    <div class="content-area">
+        <div class="grid-3">
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-file-invoice"></i></div>
+                <h3>Cơ bản: Slide AI</h3>
+                <p>Chuẩn hóa Markdown, dùng NotebookLM & Gamma để tạo Slide chuyên nghiệp trong 5 phút.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-code"></i></div>
+                <h3>Nâng cao: Landing Page</h3>
+                <p>Thiết kế web chuyển đổi cao chuẩn Stripe/Linear. 12 thành phần cốt lõi và Meta-Prompting.</p>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-microchip"></i></div>
+                <h3>Tự động hóa</h3>
+                <p>Xây dựng Claude Skills để đóng gói quy trình nghiệp vụ (Tờ trình, Báo cáo kỹ thuật).</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer-info">Trang 02 | VTNet Internal</div>
+</div>
+
+<!-- SLIDE 3: CHUẨN HÓA DỮ LIỆU (MARKDOWN) -->
+<div class="slide-container" id="slide3">
+    <h2 class="slide-title">Chuẩn hóa dữ liệu cho AI</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <p>AI xử lý dựa trên <strong>Cấu trúc dữ liệu</strong>, không phải cảm nhận. Tài liệu Markdown (.md) là "ngôn ngữ chung" tốt nhất.</p>
+                <ul class="bullet-list" style="margin-top: 20px;">
+                    <li><i class="fa-solid fa-hashtag"></i> <strong>Phân cấp Heading:</strong> Dùng # H1, ## H2 để chia ý.</li>
+                    <li><i class="fa-solid fa-list-ul"></i> <strong>Danh sách:</strong> Dùng "-" hoặc "1." cho bullet points.</li>
+                    <li><i class="fa-solid fa-code"></i> <strong>Khối mã:</strong> Bao bọc code hoặc bảng biểu trong ```.</li>
+                </ul>
+                <div class="highlight-box">
+                    <strong>Mẹo:</strong> Chuyển Word sang Markdown trước khi đưa vào AI để có độ chính xác 99%.
+                </div>
+            </div>
+            <div class="image-box">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/14728664567678973796" alt="Markdown Example">
+            </div>
+        </div>
+    </div>
+    <div class="footer-info">Trang 03 | VTNet Internal</div>
+</div>
+
+<!-- SLIDE 4: BỘ CÔNG CỤ SLIDE AI -->
+<div class="slide-container" id="slide4">
+    <h2 class="slide-title">Hệ sinh thái Slide AI "Fast & Pro"</h2>
+    <div class="content-area">
+        <div class="grid-3">
+            <div class="card">
+                <div class="badge">CHÍNH XÁC</div>
+                <h3>NotebookLM</h3>
+                <p>Giữ nguyên 100% nội dung gốc (verbatim). Tốt nhất cho báo cáo kỹ thuật, tờ trình chuyên sâu.</p>
+            </div>
+            <div class="card">
+                <div class="badge">THẨM MỸ</div>
+                <h3>Gamma App</h3>
+                <p>Chế độ "Studio Mode" tạo visual hiện đại, hình ảnh 8K sắc nét. Phù hợp thuyết trình sự kiện.</p>
+            </div>
+            <div class="card">
+                <div class="badge">LINH HOẠT</div>
+                <h3>Gemini Canvas</h3>
+                <p>Chỉnh sửa nội dung & ảnh trực tiếp qua hội thoại. Xuất thẳng sang Google Slides nội bộ.</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer-info">Trang 04 | VTNet Internal</div>
+</div>
+
+<!-- SLIDE 5: TINH CHỈNH TRÊN CANVA -->
+<div class="slide-container" id="slide5">
+    <h2 class="slide-title">Canva: Bước hoàn thiện cuối cùng</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div class="image-box">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/5114314142357272041" alt="Canva Design">
+            </div>
+            <div>
+                <h3>Xóa "vết tích" AI & Branding</h3>
+                <ul class="bullet-list">
+                    <li><i class="fa-solid fa-eraser"></i> <strong>Magic Eraser:</strong> Xóa logo NotebookLM/Gamma thừa.</li>
+                    <li><i class="fa-solid fa-font"></i> <strong>Chuẩn Font:</strong> Áp dụng bộ Font Viettel (FS Magistral/Be Vietnam Pro).</li>
+                    <li><i class="fa-solid fa-palette"></i> <strong>Màu sắc:</strong> Nhấn mạnh các Key-point bằng mã màu #EE0033.</li>
+                </ul>
+                <div class="highlight-box">
+                    Đảm bảo tính đồng nhất với <strong>Brand Guidelines</strong> của Tổng Công ty.
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-info">Trang 05 | VTNet Internal</div>
+</div>
+
+<!-- SLIDE 6: CHIẾN LƯỢC LANDING PAGE "AI VIBE" -->
+<div class="slide-container" id="slide6">
+    <h2 class="slide-title">Landing Page Chuyển Đổi Cao</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <p>Phong cách <strong>Modern Tech</strong> (Stripe, Linear, Vercel) dành cho các dự án công nghệ tại VTNet.</p>
+                <ul class="bullet-list" style="margin-top: 15px;">
+                    <li><i class="fa-solid fa-bullseye"></i> <strong>Mục tiêu:</strong> 01 mục tiêu chuyển đổi duy nhất (Đăng ký/Tải tài liệu).</li>
+                    <li><i class="fa-solid fa-mobile-screen"></i> <strong>Kỹ thuật:</strong> HTML5 + TailwindCSS + Vanilla JS (Single File).</li>
+                    <li><i class="fa-solid fa-gauge-high"></i> <strong>Tốc độ:</strong> Nhẹ < 2MB, mở là chạy ngay trên trình duyệt.</li>
+                </ul>
+            </div>
+            <div class="card" style="background: #f1f5f9;">
+                <h3 style="font-size: 20px;"><i class="fa-solid fa-palette"></i> Hệ màu UI chuẩn:</h3>
+                <p style="font-size: 16px;">
+                    - Primary: #EE0033 (Đỏ Viettel)<br>
+                    - Text: #0F172A (Slate 900)<br>
+                    - Background: #FFFFFF / #F8FAFC<br>
+                    - Border/Divider: #E2E8F0
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="footer-info">Trang 06 | VTNet Internal</div>
+</div>
+
+<!-- SLIDE 7: QUY TẮC THIẾT KẾ BẮT BUỘC -->
+<div class="slide-container" id="slide7">
+    <h2 class="slide-title">Nguyên tắc thiết kế chuẩn chuyên gia</h2>
+    <div class="content-area">
+        <div class="grid-3">
+            <div class="card" style="text-align: left;">
+                <h3>01. Hierarchy</h3>
+                <p style="font-size: 16px;">H1: 64px (Bold)<br>H2: 40px<br>Body: 16-18px<br>Line-height: 1.6</p>
+            </div>
+            <div class="card" style="text-align: left;">
+                <h3>02. Spacing</h3>
+                <p style="font-size: 16px;">Whitespace rộng rãi.<br>Padding-y section:<br>80px - 120px.<br>Tránh nhồi nhét nội dung.</p>
+            </div>
+            <div class="card" style="text-align: left;">
+                <h3>03. Visuals</h3>
+                <p style="font-size: 16px;">Bo góc: 12px (Card)<br>Button: 9999px (Pill)<br>Shadow: Tinh tế (Soft shadow), không dày.</p>
+            </div>
+        </div>
+        <div class="highlight-box">
+            <strong>Lưu ý:</strong> Dùng Lucide Icons thay cho Emoji ở các nút điều hướng (CTA) quan trọng.
+        </div>
+    </div>
+    <div class="footer-info">Trang 07 | VTNet Internal</div>
+</div>
+
+<!-- SLIDE 8: CẤU TRÚC LANDING PAGE 12 THÀNH PHẦN -->
+<div class="slide-container" id="slide8">
+    <h2 class="slide-title">Cấu trúc Landing Page hoàn chỉnh</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div class="image-box">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/1699559146324875960" alt="LP Structure">
+            </div>
+            <div style="font-size: 17px;">
+                <p><strong>Cấu trúc luồng tâm lý khách hàng:</strong></p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                    <div>1. Nav Bar (Logo+CTA)</div>
+                    <div>7. How it works</div>
+                    <div>2. Hero Section (H1+CTA)</div>
+                    <div>8. Speakers/Experts</div>
+                    <div>3. Social Proof (Logo đối tác)</div>
+                    <div>9. Pricing/Course Info</div>
+                    <div>4. Pain Point (Nỗi đau)</div>
+                    <div>10. FAQ (Câu hỏi)</div>
+                    <div>5. Solution (Giải pháp)</div>
+                    <div>11. Final CTA (Chốt)</div>
+                    <div>6. Features (Tính năng)</div>
+                    <div>12. Footer (Liên hệ)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer-info">Trang 08 | VTNet Internal</div>
+</div>
+
+<!-- SLIDE 9: TRANG KẾT - THỰC HÀNH -->
+<div class="slide-container" id="slide9" style="background: linear-gradient(135deg, #EE0033 0%, #990022 100%);">
+    <div class="content-area" style="text-align: center; color: white;">
+        <h1 style="color: white; font-size: 80px;">SẴN SÀNG CHƯA?</h1>
+        <p style="color: rgba(255,255,255,0.9); font-size: 28px; margin-top: 20px;">Hãy sao chép Meta-Prompt trong tài liệu và bắt đầu tạo Landing Page đầu tiên của bạn!</p>
+        <div style="margin-top: 60px;">
+            <p style="font-weight: bold; font-size: 24px;">TRÂN TRỌNG CẢM ƠN!</p>
+            <p style="font-size: 16px; opacity: 0.8;">VIETTEL NETWORKS — SÁNG TẠO VÌ CON NGƯỜI</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
